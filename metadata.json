@@ -1,0 +1,6 @@
+{
+  "name": "Matrix X — Smart Medicine Discovery & Traceability",
+  "description": "Centralized medicine discovery, batch traceability, cold-chain temperature monitoring, and smart expiry management platform for India.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
